@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>nusaiba</title>
-    <link rel="icon" type="image/png" href="images.png" />
+  <link rel="icon" type="image/png" href="images.png" />
 
   <style>
     body {
@@ -16,25 +16,29 @@
       text-align: center;
     }
 
-.page {
-  padding: 110px 20px 60px;
-}
+    .page {
+      padding: 110px 20px 60px;
+    }
 
-.footer {
-  padding: 30px 20px 90px;
-  border-top: 1px solid rgba(255,255,255,.12);
+    .footer {
+      padding: 30px 20px 90px;
+      border-top: 1px solid rgba(255,255,255,.12);
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 18px;
-}  
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 18px;
+    }
 
     h1 {
       font-size: clamp(32px, 5vw, 60px);
       font-weight: 300;
-      margin: 0 0 40px;
+      margin: 0 0 12px;
       letter-spacing: -4px;
+    }
+
+    .tagline {
+      margin-bottom: 30px;
     }
 
     .card {
@@ -64,25 +68,25 @@
       display: block;
     }
 
-.button {
-  position: absolute;
-  left: 50%;
-  bottom: 18px;
-  transform: translateX(-50%);
+    .button {
+      position: absolute;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
 
-  padding: 10px 24px;
-  border-radius: 999px;
+      padding: 10px 24px;
+      border-radius: 999px;
 
-  background: rgba(255, 255, 255, 0.28);
-  border: 1px solid rgba(255,255,255,.35);
-  backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.28);
+      border: 1px solid rgba(255,255,255,.35);
+      backdrop-filter: blur(8px);
 
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  letter-spacing: 2px;
-  white-space: nowrap;
-}
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+      letter-spacing: 2px;
+      white-space: nowrap;
+    }
 
     h2 {
       font-size: clamp(24px, 4vw, 38px);
@@ -121,35 +125,37 @@
 
   <main class="page">
     <h1>nusaiba music</h1>
-        <div>
+
+    <div class="tagline">
       not for losers with bad music taste
     </div>
 
     <section class="card">
-            <div class="tile">
-        <img src="instagram.jpg" alt="Music studio wall" />
-        <a class="button" href="https://www.instagram.com/nusaibatron/">INSTAGRAM</a>
+      <div class="tile">
+        <img src="spotify.png" alt="Spotify" />
+        <a class="button" href="https://open.spotify.com/artist/7qUeg1VPmad5fu1uajKAEi">SPOTIFY</a>
       </div>
+
       <div class="tile">
         <img src="youtube.jpg" alt="Nusaiba playing guitar" />
         <a class="button" href="https://www.youtube.com/@nusaibatron">YOUTUBE</a>
       </div>
 
-
       <div class="tile">
-        <img src="spotify.png" alt="Spotify" />
-        <a class="button" href="https://open.spotify.com/artist/7qUeg1VPmad5fu1uajKAEi">SPOTIFY</a>
+        <img src="instagram.jpg" alt="Music studio wall" />
+        <a class="button" href="https://www.instagram.com/nusaibatron/">INSTAGRAM</a>
       </div>
     </section>
 
     <!-- <h2>these words are my heart &amp; soul :)</h2> -->
 
-
   </main>
-    <footer class="footer">
-  <a href="/join/">Join the Team</a>
-  <span>•</span>
-  <a href="/book/">Book a Show</a>
-</footer>
+
+  <footer class="footer">
+    <a href="/join/">Join the Team</a>
+    <span>•</span>
+    <a href="/book/">Book a Show</a>
+  </footer>
+
 </body>
 </html>
